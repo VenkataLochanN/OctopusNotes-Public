@@ -1,3 +1,13 @@
+40 (v2026.12.8.r)
+- settings: reordered — Community stays on top, then General, Editing, Home screen, Fonts, User requests, Data, Sync folder, About; experimental low-latency inking moved into Developer options
+- fix: home thumbnails no longer show a blank last page — notebooks whose final PDF page is an unwritten trailer now preview the closest earlier page that has ink (previously dark-page notebooks looked like they had no preview at all)
+- fix: freshly drawn handwriting no longer comes back coarse/angular after closing and reopening a notebook (the exact pen input points were dropped when a stroke landed on a layer, so the encoder re-sampled every stroke at a 2px step on save)
+- cleaned up the export dailog and ported it to claymorph.
+- moved the export dialog's hints behind a small info icon
+- renamed "Export the note's own PDF" to "Pure export" and shortened its hint
+- claymorph: the Pages from/to fields are compact clay bars
+- claymorph: the note and folder three-dot menus are clay panels
+
 38 (v2026.11.16.r)
 - fixed a bug where dotted and dashed lines got replaced with normal storkes when reopening the notes.
 - The appearance dialog now previews before applying the theme.
