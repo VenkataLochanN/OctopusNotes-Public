@@ -1,3 +1,18 @@
+41 (v2026..r)
+- new: the Inkwell theme family in Settings → General → Theme, the app's own look instead of the wallpaper's: warm paper and octopus-rust ink in light, abyss and ember in dark, each with System, Light and Dark modes. The rust is the family's default accent, and the preset accents still work on top
+- fix: touching the screen while a zoomed-out PDF is still gliding now stops it on the spot. The fling used to keep running under the finger while the scroll fought back, so the page shuttled up and down instead of staying where you held it
+- fix: pasted ink now appears straight away instead of only after switching tabs. A paste made while a notebook's pages were still loading used to be overwritten when the load finished; the loader now merges freshly added strokes instead of replacing the whole page
+- new: video tool in both editors. Pick a clip to place it on the page (its poster frame shows with a play disc), then tap the frame to play it full screen. The player's rewind and fast-forward buttons skip by the second counts you set in Settings → Video player (10 seconds each by default), and the bar also has a progress slider, a volume slider with a mute toggle, and hides itself while the clip plays
+- new: drag images or videos straight onto a page or board. A preview shows what you dropped first, then Add puts them on the page; files that aren't images or videos are skipped
+- new: the ⋮ more-options popup of the pen, pencil, brush and highlighter now carries a Draw & Hold On/Off switch, so you can turn the shape-snap off per tool right where you draw (same setting as Settings → Editing, applied instantly)
+- fix: Draw & Hold no longer boxes writing. Curved letters and open bowls no longer snap to a box/ellipse around the stroke, and shaky or flared arrow heads are recognised again (the arrow tip is now found as the end of the shaft's straight run instead of the raw farthest point, which a wing could outdistance). Unknown strokes stay freehand
+- new: the highlighter blend now defaults to Auto and stays there until you pick Normal or Inverse. Auto picks the blend to match the page as you draw: Normal on white pages, Inverse on dark ones, so it follows pages without you having to press Auto again. A little i beside the Blend row explains the difference
+- new: Settings → Editing → "Draw & Hold" switch, to turn the hold-to-snap-to-shape feature off entirely    
+- I deleted some more entries.. AGAIN !
+
+
+I left working on the split screen currently as one can use android's native multitasking and is much better.
+
 40 (v2026.12.8.r)
 - settings: reordered — Community stays on top, then General, Editing, Home screen, Fonts, User requests, Data, Sync folder, About; experimental low-latency inking moved into Developer options
 - fix: home thumbnails no longer show a blank last page — notebooks whose final PDF page is an unwritten trailer now preview the closest earlier page that has ink (previously dark-page notebooks looked like they had no preview at all)
